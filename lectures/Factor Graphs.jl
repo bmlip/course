@@ -493,7 +493,7 @@ md"""
 # ╔═╡ 0633afea-5e92-4bad-8402-d159c534af81
 TwoColumn(
 md"""
-As an example, let´s evaluate the SP messages for the **equality node** 
+As an example, let's evaluate the SP messages for the **equality node** 
 
 ```math 
 f_=(x,y,z) = \delta(z-x)\delta(z-y) \,.
