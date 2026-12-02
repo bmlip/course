@@ -153,11 +153,18 @@ You can access all lecture materials online through the links below:
   </tr>
   <tr>
     <td>04-Dec-2026 <em>(Fri)</em></td>
-    <td>⚪️ B6: Regression<br/>
-    🔴 Pick-up assignment A1</td>
+    <td>⚪️ B6: Regression</td>
     <td><a href="https://bmlip.github.io/course/lectures/Regression.html">B6</a></td>
     <td><a>A1</a> (TBA)<br/>(<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment">how to open</a>)</td>
     <td><a href="https://youtu.be/2llpaRSN2Wc">B6.1</a>, <a href="https://youtu.be/TSoYnO6oXhw">B6.2</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>07-Dec-2026 <em>(Mon)</em></td>
+    <td>🔴 Pick-up assignment A1</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
