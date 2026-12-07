@@ -162,7 +162,7 @@ You can access all lecture materials online through the links below:
   <tr>
     <td>07-Dec-2026 <em>(Mon)</em></td>
     <td colspan="2">🔴 Pick-up assignment A1</td>
-    <td><a>A1</a> (TBA)<br/>(<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment">how to open</a>)</td>
+    <td><a href="https://github.com/bmlip/course/blob/main/assignments/human/A1%20-%20Rough%20Seas.jl">A1</a><br/>(<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment">how to open</a>)</td>
     <td></td>
     <td></td>
   </tr>
