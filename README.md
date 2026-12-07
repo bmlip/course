@@ -264,7 +264,7 @@ You can access all lecture materials online through the links below:
     <td></td>
   </tr>
   <tr>
-    <td>TBD</td>
+    <td>15-Apr-2027 <em>(Thu)</em></td>
     <td colspan="5">🔵 resit written examination (18:00-21:00)</td>
   </tr>
 
