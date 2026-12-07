@@ -149,7 +149,7 @@ You can access all lecture materials online through the links below:
     <td><a href="https://bmlip.github.io/course/probprog/PP1%20-%20Bayesian%20inference%20in%20conjugate%20models.html">W1</a></td>
     <td><a href="https://canvas.tue.nl/courses/37173/assignments/159571">submit A0</a></td>
     <td></td>
-    <td></td>
+    <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6297830">W1</a></td>
   </tr>
   <tr>
     <td>04-Dec-2026 <em>(Fri)</em></td>
@@ -157,7 +157,7 @@ You can access all lecture materials online through the links below:
     <td><a href="https://bmlip.github.io/course/lectures/Regression.html">B6</a></td>
     <td></td>
     <td><a href="https://youtu.be/2llpaRSN2Wc">B6.1</a>, <a href="https://youtu.be/TSoYnO6oXhw">B6.2</a></td>
-    <td></td>
+    <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6301693">B6</a></td>
   </tr>
   <tr>
     <td>07-Dec-2026 <em>(Mon)</em></td>
