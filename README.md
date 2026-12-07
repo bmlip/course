@@ -161,8 +161,8 @@ You can access all lecture materials online through the links below:
   </tr>
   <tr>
     <td>07-Dec-2026 <em>(Mon)</em></td>
-    <td colspan="2">🔴 Pick-up assignment A1</td>
-    <td><a href="https://github.com/bmlip/course/blob/main/assignments/human/A1%20-%20Rough%20Seas.jl">A1</a><br/>(<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment">how to open</a>)</td>
+    <td colspan="2">🔴 Pick-up assignment A1<br>🔴 Pick-up assignment Human+AI</td>
+    <td><a href="https://github.com/bmlip/course/blob/main/assignments/human/A1%20-%20Rough%20Seas.jl">A1</a><br/>(<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment">how to open</a>)<br/><a href="https://github.com/bmlip/course/blob/main/assignments/human%2Bai/Assignment%20Human%2BAI%20Track.zip">H+AI</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -195,7 +195,7 @@ You can access all lecture materials online through the links below:
     <td>🟢 W3: Probabilistic Programming 3 - Variational Bayesian inference<br/>
     🔴 Submission deadline assignment A1</td>
     <td><a href="https://bmlip.github.io/course/probprog/PP3%20-%20variational%20Bayesian%20inference.html">W3</a></td>
-    <td><a>submit A1</a> (TBA)</td>
+    <td><a href="https://canvas.tue.nl/courses/37173/assignments/159572">submit A1</a></td>
     <td></td>
     <td></td>
   </tr>
@@ -231,6 +231,14 @@ You can access all lecture materials online through the links below:
     <td>15-Jan-2027 <em>(Fri)</em></td>
     <td>🟢 W5: Probabilistic Programming 5 - Bayesian control and active inference</td>
     <td><a href="https://bmlip.github.io/course/probprog/PP5%20-%20Bayesian%20control%20and%20active%20inference.html">W5</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>19--21-Jan-2027</td>
+    <td>🔴 Oral assessments Human+AI Track</td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
@@ -341,8 +349,8 @@ Throughout the course, you can read _Minis_ that deep-dive into specific topics.
 
 ### Assignments
 
-- We will have two assignments where you have to use probabilistic programming to solve real-world challenges. You can download and submit the assignments through the "A*" links in the table above.
-- This year, we will also run an experiment with an "AI track" where you are free to use AI as a tool. However, the assignment will be structured differently to avoid having the AI solve all the problems by itself. More information will be given in the first session on November 11th.
+- We will have two assignments where you have to use probabilistic programming to solve real-world challenges. You can download and submit the assignments through the `A*` links in the table above.
+- This year, we will also run an experiment with an "AI track" where you are free to use AI as a tool. However, the assignment will be structured differently to avoid having the AI solve all the problems by itself. It is available under the `H+AI` link in the table above. You can choose between two topics and will be assessed via oral exam. The assesment rubric is in the assignment zip file.
 
 <!---
 - Programming assignments should be submitted before the indicated deadlines at the [Canvas Assignments tab](https://canvas.tue.nl/courses/26086/assignments).
