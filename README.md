@@ -122,7 +122,7 @@ You can access all lecture materials online through the links below:
     <td>🟢 W0: Introduction to Julia &amp; assignments<br/>
     🔴 Pick-up assignment A0</td>
     <td><a href="https://bmlip.github.io/course/probprog/Intro%20to%20Julia.html">W0</a></td>
-    <td><a href="https://github.com/bmlip/course/blob/main/assignments/A0%20-%20Julia%20Programming.jl">A0</a> (<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment"> how to open</a>)</td>
+    <td><a href="https://github.com/bmlip/course/blob/main/assignments/human/A0%20-%20Julia%20Programming.jl">A0</a> (<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment"> how to open</a>)</td>
     <td></td>
     <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6282129">W0</a></td>
   </tr>
