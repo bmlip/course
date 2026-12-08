@@ -69,7 +69,7 @@ challenge_statement("Apple or Peach?" , color= "red", header_level=1 )
 
 # ╔═╡ 876f47d8-b272-4e23-b5ec-5c7d615ff618
 begin
-	N_bond = @bindname N Slider(1:250; show_value=true, default=50)
+	N_bond = @bindname N Slider(20:250; show_value=true, default=50)
 end
 
 # ╔═╡ f63b65b9-86c8-420b-b2d5-28268782f155
