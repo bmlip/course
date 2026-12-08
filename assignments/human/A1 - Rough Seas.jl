@@ -124,11 +124,10 @@ html"""
 md"""
 ## Our buoy
 
-We consider a buoy like the first one of the Lysekil project: a flat cylinder with a **diameter of 3 m**, a height of 0.8 m and a weight of about 1000 kg ([source](https://en.wikipedia.org/wiki/Lysekil_Project)). We are interested to place this buoy off the Dutch coast, but we first want to analyse the feasibility. In this assignment, we will answer 3 questions, based on wave data collected by another group of scientisist:
+We consider a buoy like the first one of the Lysekil project: a flat cylinder with a **diameter of 3 m**, a height of 0.8 m and a weight of about 1000 kg ([source](https://en.wikipedia.org/wiki/Lysekil_Project)). We are interested to place this buoy off the Dutch coast, but we first want to analyse the feasibility. In this assignment, we will answer 2 questions, based on wave data collected by another group of scientisist:
 
 1. **Basics: How big are the waves?** (Part 1)
 2. **Weather: How often are the waves suitable for producing power?** (Part 2)
-3. **Tides: How much does the tide change the water level?** The rope has a fixed length, so the generator has to cope with the rising and falling sea. (Part 3)
 """
 
 # ╔═╡ 7722716d-8240-5a83-b3c7-5f40ba443bc0
