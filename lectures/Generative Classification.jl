@@ -69,7 +69,7 @@ challenge_statement("Apple or Peach?" , color= "red", header_level=1 )
 
 # ╔═╡ 876f47d8-b272-4e23-b5ec-5c7d615ff618
 begin
-	N_bond = @bindname N Slider(1:250; show_value=true, default=50)
+	N_bond = @bindname N Slider(20:250; show_value=true, default=50)
 end
 
 # ╔═╡ f63b65b9-86c8-420b-b2d5-28268782f155
@@ -180,7 +180,7 @@ p(x_n,\mathcal{C}_k|\,\theta) = \pi_k \cdot \mathcal{N}(x_n|\mu_k,\Sigma) \,,
 ``` 
 leading to
 ```math
-p(x_n,y_n|\,\theta) = \prod_{k=1}^K \big( \pi_k \cdot \mathcal{N}(x|\mu_k,\Sigma)\big)^{y_{nk}} 
+p(x_n,y_n|\,\theta) = \prod_{k=1}^K \big( \pi_k \cdot \mathcal{N}(x_n|\mu_k,\Sigma)\big)^{y_{nk}} 
 ``` 		   
 
 """)
