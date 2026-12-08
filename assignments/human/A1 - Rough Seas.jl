@@ -124,11 +124,10 @@ html"""
 md"""
 ## Our buoy
 
-We consider a buoy like the first one of the Lysekil project: a flat cylinder with a **diameter of 3 m**, a height of 0.8 m and a weight of about 1000 kg ([source](https://en.wikipedia.org/wiki/Lysekil_Project)). We are interested to place this buoy off the Dutch coast, but we first want to analyse the feasibility. In this assignment, we will answer 3 questions, based on wave data collected by another group of scientisist:
+We consider a buoy like the first one of the Lysekil project: a flat cylinder with a **diameter of 3 m**, a height of 0.8 m and a weight of about 1000 kg ([source](https://en.wikipedia.org/wiki/Lysekil_Project)). We are interested to place this buoy off the Dutch coast, but we first want to analyse the feasibility. In this assignment, we will answer 2 questions, based on wave data collected by another group of scientisist:
 
 1. **Basics: How big are the waves?** (Part 1)
 2. **Weather: How often are the waves suitable for producing power?** (Part 2)
-3. **Tides: How much does the tide change the water level?** The rope has a fixed length, so the generator has to cope with the rising and falling sea. (Part 3)
 """
 
 # ╔═╡ 7722716d-8240-5a83-b3c7-5f40ba443bc0
@@ -279,7 +278,7 @@ Let's look at the 6-hour recording of 30 January 2022, an evening with moderate 
 """
 
 # ╔═╡ d8c6f488-7d42-5f3c-b84b-153008394e76
-flat_start, flat_end = 0.0, 180.0 # the first 2 minutes
+flat_start, flat_end = 0.0, 180.0 # the first 3 minutes
 
 # ╔═╡ 2decf036-a1f4-5ffa-aa55-867cee25c6d3
 flat = records.moderate[
@@ -423,7 +422,7 @@ Wave energy scientists are interested in ``H_s``, the **significant wave height*
 # ╔═╡ 2cb61594-39a6-466f-ad13-d14c86be8fdb
 md"""
 #### Better than the original!
-Let's compare our result to the reference value computed by the TU Delft scientists. (Note though: this is an average for the full first hour, not just the first 2 minutes.) This is what they report:
+Let's compare our result to the reference value computed by the TU Delft scientists. (Note though: this is an average for the full first hour, not just the first 3 minutes.) This is what they report:
 """
 
 # ╔═╡ fadba106-18f4-4e8a-9708-313e2952ab27
@@ -438,7 +437,7 @@ Here you see a benefit of using a Bayesian method: we can provide not just an es
 md"""
 $(exercise_statement("Measurement noise"))
 
-Fantastic! We now have a method to estimate wave height from a short snippet of time series data (like 2 minutes). And we are able to quantify the accuracy of our result.
+Fantastic! We now have a method to estimate wave height from a short snippet of time series data (like 3 minutes). And we are able to quantify the accuracy of our result.
 
 Something we didn't take into account is **measurement noise**. The measurement were made using an "Acoustic Doppler Profiler", which adds some sensor noise to each measurement. **We can see this during calm seas**, where we see lots of (high-frequency) noise.
 
@@ -459,7 +458,7 @@ We want to take this noise into account when estimating ``\tau`` and ``H_s``. Th
 md"""
 👉 _(2 points, extra challenging! 🔥)_ Reuse code from previous exercises to estimate the sensor noise. Use this to correct your previous result of ``\tau``, using any method that you want.
 
-Here is ``\eta`` during 2 minutes of calm weather:
+Here is ``\eta`` during 3 minutes of calm weather:
 """
 
 # ╔═╡ 9778f3f3-6249-4067-88ef-8431a8ed140d
@@ -662,6 +661,31 @@ Average the values `x` over consecutive blocks of `N` entires.
 """
 function block_means(xs::Vector, N::Int64)
 	sum(xs[i .+ (1:N:end-N)] for i in 0:(N-1)) ./ N
+end
+
+# ╔═╡ cbcc0893-e3a5-5e48-9056-748dfd7a38bd
+let
+	good = records.moderate.flag .== 1
+	
+	t_hours = records.moderate.t_s[good] ./ 3600
+	plot(t_hours, records.moderate.h_ast_m[good];
+		 lw=0.3, c=:gray, 
+		 label="measurements (4 per second)", 
+		 xlabel="hours since 17:00 UTC (30 January 2022)", 
+		 ylabel="h_ast (m)", 
+		 size=(800, 320), legend=:topleft,
+	)
+
+	minute_t = block_means(records.moderate.t_s[good], 4*60)
+	minute_level = block_means(records.moderate.h_ast_m[good], 4*60)
+	plot!(minute_t ./ 3600, minute_level;
+		  c=:black, lw=2, label="1-minute average",
+	)
+	
+	vspan!([flat_start, flat_end] ./ 3600;
+		   c=:orange, alpha=0.5, 
+		   label="flat window",
+	)
 end
 
 # ╔═╡ 72a8ba55-f83c-5454-b3c0-eda8d4c18cee
@@ -3126,6 +3150,7 @@ uuid = "23338594-aafe-5451-b93e-139f81909106"
 # ╟─cf479aef-965a-4af5-9926-37a1e212dd52
 # ╟─67261097-6937-55e1-9432-72a200dca471
 # ╠═d8c6f488-7d42-5f3c-b84b-153008394e76
+# ╟─cbcc0893-e3a5-5e48-9056-748dfd7a38bd
 # ╟─2decf036-a1f4-5ffa-aa55-867cee25c6d3
 # ╟─4b0eb9ce-ef52-465f-bade-7471a316c84e
 # ╠═66532008-4cf9-5a17-b3f7-c9b3a5981d2d
