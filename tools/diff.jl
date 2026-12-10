@@ -55,6 +55,9 @@ PlutoNotebookComparison.compare_PR(source;
     drama_checkers,
 )
 
+# DramaBrokenLink only collected the links of each notebook, check them all now.
+check_all_links()
+
 
 
 
