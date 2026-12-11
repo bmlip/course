@@ -187,7 +187,7 @@ Now that we have our model, it is time to infer parameters.
 """
 
 # ╔═╡ 9ee9299e-0c7c-4ec8-87fa-4300c2ac3922
-function covellipse_many(distr; n_std, kwargs...)
+function covellipse_many(distr; n_std=2, kwargs...)
 	p = plot()
 	for n in n_std
 		covellipse!(p, mean(distr), cov(distr); n_std=n, kwargs...)
@@ -356,10 +356,11 @@ These arguments will be explained in [Probabilistic Programming 3](https://bmlip
 hide_solution(md"""			  
 ```julia			
 results_classifier = infer(
-			  model = linear_classification(N=num_train),
-			  data = (X = [[features_train[i,:]; 1.] for i in 1:num_train], 
-					  y = labels_train),
-			  iterations = 10,
+	  model = linear_classification(N=num_train),
+	  data = (X = [[features_train[i,:]; 1.] for i in 1:num_train], 
+			  y = labels_train),
+	  iterations = 10,
+	  returnvars = (w = KeepLast(),),
 )
 ```			  
 """)
@@ -390,16 +391,16 @@ let
 	S_cix = cov( results_classifier.posteriors[:w])[cix,cix]
 	post_cix = MvNormal(m_cix, S_cix)
 	
-	p2a = covellipse_many(prior_cix,
-					xlabel="feature $(cix[1])",
-					ylabel="feature $(cix[2])",
-					title="Prior",
-					common_kwargs...)
+	p2a = covellipse_many(prior_cix;
+			xlabel="feature $(cix[1])",
+			ylabel="feature $(cix[2])",
+			title="Prior",
+			common_kwargs...)
 
-	p2b = covellipse_many(post_cix,
-				    xlabel="feature $(cix[1])",
-				    title="Posterior",
-					common_kwargs...)
+	p2b = covellipse_many(post_cix;
+			xlabel="feature $(cix[1])",
+			title="Posterior",
+			common_kwargs...)
 
 	plot(p2a,p2b, layout=(1,2), size=(600,400))
 end
