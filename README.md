@@ -161,7 +161,7 @@ You can access all lecture materials online through the links below:
   </tr>
   <tr>
     <td>07-Dec-2026 <em>(Mon)</em></td>
-    <td colspan="2">🔴 Pick-up assignment A1<br>🔴 Pick-up assignment Human+AI</td>
+    <td colspan="2">🔴 Pick-up assignment A1<br/>🔴 Pick-up assignment Human+AI</td>
     <td><a href="https://github.com/bmlip/course/blob/main/assignments/human/A1%20-%20Rough%20Seas.jl">A1</a><br/>(<a href="https://github.com/bmlip/course/blob/main/Software%20installation.md#how-to-open-an-assignment">how to open</a>)<br/><a href="https://github.com/bmlip/course/blob/main/assignments/human%2Bai/Assignment%20Human%2BAI%20Track.zip">H+AI</a></td>
     <td></td>
     <td></td>
@@ -172,7 +172,7 @@ You can access all lecture materials online through the links below:
     <td><a href="https://bmlip.github.io/course/lectures/Generative%20Classification.html">B7</a>, <a href="https://bmlip.github.io/course/lectures/Discriminative%20Classification.html">B8</a></td>
     <td></td>
     <td><a href="https://youtu.be/IzNDzIcrhLA">B7</a>, <a href="https://youtu.be/Y7q0JQKNfjM">B8</a></td>
-    <td></td>
+    <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6313863">B7,8</a></td>
   </tr>
   <tr>
     <td>11-Dec-2026 <em>(Fri)</em></td>
@@ -180,7 +180,7 @@ You can access all lecture materials online through the links below:
     <td><a href="https://bmlip.github.io/course/probprog/PP2%20-%20Bayesian%20regression%20and%20classification.html">W2</a></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6317712">W2</a></td>
   </tr>
   <tr>
     <td>16-Dec-2026 <em>(Wed)</em></td>
