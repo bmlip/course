@@ -188,7 +188,7 @@ You can access all lecture materials online through the links below:
     <td><a href="https://bmlip.github.io/course/lectures/Latent%20Variable%20Models%20and%20VB.html">B9</a></td>
     <td></td>
     <td><a href="https://youtu.be/pVWdm9fQT6Y">B9.1</a>, <a href="https://youtu.be/mg9HGykqEbw">B9.2</a></td>
-    <td></td>
+    <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6326572">B9</a></td>
   </tr>
   <tr>
     <td>18-Dec-2026 <em>(Fri)</em></td>
@@ -197,7 +197,7 @@ You can access all lecture materials online through the links below:
     <td><a href="https://bmlip.github.io/course/probprog/PP3%20-%20variational%20Bayesian%20inference.html">W3</a></td>
     <td><a href="https://canvas.tue.nl/courses/37173/assignments/159572">submit A1</a></td>
     <td></td>
-    <td></td>
+    <td><a href="https://tue.video.yuja.com/P/VideoManagement/MediaLibrary/MediaChannel/93358/WatchVideo/6330152">W3</a></td>
   </tr>
   <tr>
     <td colspan="6" style="text-align:center">🔵 break</td>
