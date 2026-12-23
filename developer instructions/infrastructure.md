@@ -5,6 +5,12 @@ This file describes the infrastructure powering the site. In summary, we have:
 - PR test: a GitHub action that run on every PR to run some automatic checks (broken URLs, no cell errors, etc).
 - Slider server: this is a live Julia process running on a 32GB linux server (hosted by SURF Research Cloud). The Julia process runs the PlutoSliderServer.jl server. It adds interactivity on top of the static HTML content (so you can move sliders and see plots update). It works as an API server (available at https://surfer.bmlip.nl/) that the main static site uses to request interactive content. If this site is down, the static lectures are still live, without interactiity.
 
+> [!HINT]
+> 
+> _Good luck, you got this! You will need some passwords, keys, etc. Fons sent them to Dmitry and Wouter Kouw in an email dated 23 dec 2026. Ciao!_
+> 
+> _-fons_
+
 
 # GitHub Action 1: Static export
 > Workflow file is at `.github/workflows/ExportPluto.yaml`.
@@ -80,6 +86,8 @@ The PSS server runs on HTTP, but to request from it dynamically, we need https. 
 Currently, I set up an A record on the DNS of bmlip.nl (cloudflare), so now we have:
 
 https://surfer.bmlip.nl// -> http://145.38.187.167/
+
+The cloudflare account was registered on Fons's private email address. See the email from fons on 23 dec 2026 to get access.
 
 
 ## Setup
