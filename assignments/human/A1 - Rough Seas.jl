@@ -500,7 +500,7 @@ A wave energy converter cannot produce power in all conditions. We distinguish t
 
 Let's use the hourly data (with ``H_s`` already computed by TU Delft smarties) from November 2021 to April 2022 to find out how often each mode occurs. 
 
-> This period includes storm Corrie on 31 January 2022 (Fons's birthday!), so there should be interested differences between the months!
+> This period includes storm Corrie on 31 January 2022 (Fons's birthday!), so there should be interesting differences between the months!
 """
 
 # ╔═╡ a0f0c9c1-1d67-55fc-933b-82990c85bf06
